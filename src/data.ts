@@ -18,13 +18,19 @@ export const SALON_INFO = {
     "A Luxury Unisex Experience in Lucknow"
   ]
 };
+import heroImg from "./assets/images/salon_hero_1781586888239.jpg";
+import bridalImg from "./assets/images/bridal1.jpg";
+import hairImg from "./assets/images/Hair_style.jpg";
+import nailImg from "./assets/images/Nail_art.jpg";
+import nailImg from "./assets/images/Nail_art.jpg";c
 
 export const IMAGES = {
-  hero: "/src/assets/images/salon_hero_1781586888239.jpg",
-  bridal: "/src/assets/images/bridal1.jpg",
-  hair: "/src/assets/images/Hair_style.jpg",
-  nail: "/src/assets/images/Nail_art.jpg",
-  skinPlaceholder: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAECNdJSVz4vRhDtLv8bIcNfSMgMMMuUKEEtwoPZXUD0EnN4XBnmnqmxS4eZAQ2ZkhpNhz_pSeFHVz6cJ2AB50NVZUisSFE7xFK3XhQ5Vw01Ii04p87JgHXZmUxPfKArRe0eH7fg=s1360-w1360-h1020-rw"
+  hero: heroImg,
+  bridal: bridalImg,
+  hair: hairImg,
+  nail: nailImg,
+  skinPlaceholder:
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAECNdJSVz4vRhDtLv8bIcNfSMgMMMuUKEEtwoPZXUD0EnN4XBnmnqmxS4eZAQ2ZkhpNhz_pSeFHVz6cJ2AB50NVZUisSFE7xFK3XhQ5Vw01Ii04p87JgHXZmUxPfKArRe0eH7fg=s1360-w1360-h1020-rw"
 };
 
 export const HIGHLIGHTS: HighlightItem[] = [

@@ -21,10 +21,10 @@ export const SALON_INFO = {
 
 export const IMAGES = {
   hero: "/src/assets/images/salon_hero_1781586888239.jpg",
-  bridal: "/src/assets/images/bridal_makeup_1781586911910.jpg",
-  hair: "/src/assets/images/hair_styling_1781586931209.jpg",
-  nail: "/src/assets/images/nail_art_1781586950650.jpg",
-  skinPlaceholder: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=800"
+  bridal: "/src/assets/images/bridal1.jpg",
+  hair: "/src/assets/images/Hair_style.jpg",
+  nail: "/src/assets/images/Nail_art.jpg",
+  skinPlaceholder: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAECNdJSVz4vRhDtLv8bIcNfSMgMMMuUKEEtwoPZXUD0EnN4XBnmnqmxS4eZAQ2ZkhpNhz_pSeFHVz6cJ2AB50NVZUisSFE7xFK3XhQ5Vw01Ii04p87JgHXZmUxPfKArRe0eH7fg=s1360-w1360-h1020-rw"
 };
 
 export const HIGHLIGHTS: HighlightItem[] = [

@@ -22,7 +22,7 @@ import heroImg from "./assets/images/salon_hero_1781586888239.jpg";
 import bridalImg from "./assets/images/bridal1.jpg";
 import hairImg from "./assets/images/Hair_style.jpg";
 import nailImg from "./assets/images/Nail_art.jpg";
-import nailImg from "./assets/images/Nail_art.jpg";c
+import nailImg from "./assets/images/Nail_art.jpg";
 
 export const IMAGES = {
   hero: heroImg,
